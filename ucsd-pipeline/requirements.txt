@@ -1,0 +1,10 @@
+# Build tools
+setuptools>=65.0.0
+wheel>=0.38.0
+
+# Core dependencies (Python 3.12+ compatible versions)
+kafka-python-ng==2.2.2
+kaggle==1.6.14
+opencv-python==4.10.0.84
+numpy>=1.26.0
+python-dotenv==1.0.0

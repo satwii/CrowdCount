@@ -1,0 +1,11 @@
+{
+  "model": "persistence",
+  "test_intervals": 30,
+  "t_plus_1_mae": 3.1206896551724133,
+  "t_plus_1_smape": 9.857131075295355,
+  "t_plus_2_mae": 3.589285714285713,
+  "t_plus_2_smape": 11.299583322252909,
+  "t_plus_3_mae": 3.4481481481481464,
+  "t_plus_3_smape": 10.88238512238831,
+  "rmse_all_horizons": 4.26007209865212
+}

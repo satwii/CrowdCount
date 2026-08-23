@@ -1,0 +1,14 @@
+{
+  "model": "CSRNet fine-tuned checkpoint",
+  "split": "all",
+  "frames": 2000,
+  "smoke_test_limited": false,
+  "device": "cuda",
+  "mae": 1.205,
+  "rmse": 1.6376812876747417,
+  "average_latency_ms": 252.61967369973718,
+  "p95_latency_ms": 256.56874501146376,
+  "fps": 3.958519878339311,
+  "parameter_count": 16263489,
+  "model_size_mb": 62.04968070983887
+}

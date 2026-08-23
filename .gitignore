@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+venv/
+.venv/
+
+# Scala / build tools
+target/
+.metals/
+.bloop/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+*~
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Datasets and raw frames
+dataset/
+UCSD_Anomaly_Dataset*/
+*.tif
+
+# Model weights and large derived training data
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.joblib
+*.keras
+experiments/crowdpulse/artifacts/csrnet_finetuned/
+experiments/crowdpulse/artifacts/p2pnet_mall/
+experiments/crowdpulse/artifacts/risk/ucsd_features.csv
+
+# Local render intermediates
+reports/**/rendered/
+
+# Local Spark/Hive state
+metastore_db/
+derby.log
